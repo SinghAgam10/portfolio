@@ -1,0 +1,16 @@
+---
+description: When the user says "start", "run autopilot", or "build my portfolio", follow START.md and agents/WORKFLOW.md to run the full Portfolio Autopilot pipeline automatically.
+globs:
+alwaysApply: false
+---
+
+# Portfolio Autopilot rule
+
+If the user message is **`start`** (or clearly asks to run autopilot / build portfolio from resume + GitHub):
+
+1. Open and follow `agents/WORKFLOW.md` completely
+2. Use the `portfolio-autopilot` skill at `.cursor/skills/portfolio-autopilot/SKILL.md`
+3. Run all scripts; fix build errors; deploy when build passes
+4. Do not ask the user to run steps you can run in the terminal
+
+Prerequisites you must verify: `.env` filled, resume in `resume/`, `npm install` done.
